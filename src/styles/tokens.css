@@ -1,0 +1,39 @@
+:root {
+  --bg: #24221F;
+  --sidebar: #302D28;
+  --inset: #39352F;
+  --line: #514A40;
+
+  --text: #EAE1D3;
+  --text-2: #B9AD9B;
+
+  --done: #A7AD91;
+  --action: #C28D65;
+
+  --font-heading: "DM Serif Display", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9rem;
+  --fs-h3: 1.375rem;
+  --fs-h2: clamp(1.75rem, 3vw, 2.25rem);
+  --fs-h1: clamp(2.5rem, 6vw, 4.5rem);
+
+  --content-width: 1120px;
+  --sidebar-width: 248px;
+  --sidebar-compact-width: 76px;
+}
+
+[data-theme="light"] {
+  --bg: #F4EFE6;
+  --sidebar: #E9E0D3;
+  --inset: #EDE5D9;
+  --line: #D5C8B7;
+
+  --text: #302820;
+  --text-2: #716557;
+
+  --done: #687454;
+  --action: #A7653F;
+}

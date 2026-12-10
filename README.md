@@ -1,75 +1,89 @@
-# React + TypeScript + Vite
+# Anusha A Rao — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal developer portfolio showcasing my projects, technical skills, and software engineering journey.
 
-Currently, two official plugins are available:
+🌐 **Live Website:** [anusha-portfolio-lime.vercel.app](https://anusha-portfolio-lime.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+I'm Anusha A Rao, a B.E. graduate in Artificial Intelligence and Machine Learning (2026), currently working as a Systems Engineer at Infosys.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+My primary interests are Java backend development, building REST APIs with Spring Boot, database management, and full-stack application development.
 
-## Expanding the ESLint configuration
+This portfolio brings together my projects, technical experience, and learning journey.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Built With
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- React
+- TypeScript
+- Vite
+- CSS
+- React Router
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Personal introduction and developer profile
+- Project showcase and individual case studies
+- Technical skills overview
+- Light and dark themes
+- Responsive sidebar navigation
+- Links to GitHub, LinkedIn, and resume
 
+## Project Structure
+
+```text
+anusha-portfolio/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── data/
+│   ├── assets/
+│   └── ...
+├── index.html
+├── package.json
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Run Locally
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+**1. Clone the repository**
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/anusharao-7/anusha-portfolio.git
 ```
+
+**2. Navigate into the project**
+
+```bash
+cd anusha-portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Deployment
+
+The portfolio is deployed using Vercel.
+
+## Connect
+
+- **Portfolio:** https://anusha-portfolio-lime.vercel.app/
+- **GitHub:** https://github.com/anusharao-7
+- **LinkedIn:** https://linkedin.com/in/anusha-rao-aiml
+- **Email:** anusha.rao.in@gmail.com
+
+---
+
+*Building, learning, and improving one project at a time.*
